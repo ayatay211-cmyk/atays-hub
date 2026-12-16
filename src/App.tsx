@@ -109,10 +109,10 @@ export default function App() {
     setLoadError('');
     try {
       const [gamesRes, moviesRes, booksRes, soundRes] = await Promise.all([
-        fetch('/games.json', { cache: 'no-store' }),
-        fetch('/movies.json', { cache: 'no-store' }),
-        fetch('/books.json', { cache: 'no-store' }),
-        fetch('/soundboard.json', { cache: 'no-store' }),
+        fetch(`${import.meta.env.BASE_URL}games.json`, { cache: 'no-store' }),
+        fetch(`${import.meta.env.BASE_URL}movies.json`, { cache: 'no-store' }),
+        fetch(`${import.meta.env.BASE_URL}books.json`, { cache: 'no-store' }),
+        fetch(`${import.meta.env.BASE_URL}soundboard.json`, { cache: 'no-store' }),
       ]);
       if (!gamesRes.ok) throw new Error(`HTTP ${gamesRes.status}`);
       const gamesData = (await gamesRes.json()) as GamesCatalog;
