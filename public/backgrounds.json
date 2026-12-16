@@ -5,18 +5,18 @@
       "id": "heavy-snowfall",
       "title": "Heavy Snowfall",
       "description": "Animated night cabin and drifting heavy snowfall canvas scene",
-      "iframeSrc": "/backgrounds/heavy-snowfall.html",
+      "iframeSrc": "/atays-hub/backgrounds/heavy-snowfall.html",
       "sourceUrl": "https://codepen.io/jsabutis/fullpage/GgmexjX?view=",
-      "iframe": "<iframe id=\"result\" name=\"CodePen\" title=\"Heavy Snowfall Background\" src=\"/backgrounds/heavy-snowfall.html\" sandbox=\"allow-downloads allow-forms allow-modals allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-same-origin allow-scripts allow-top-navigation-by-user-activation\" allow=\"accelerometer *; autoplay; xr-spatial-tracking *\" allowfullscreen=\"true\" loading=\"lazy\"></iframe>"
+      "iframe": "<iframe id=\"result\" name=\"CodePen\" title=\"Heavy Snowfall Background\" src=\"/atays-hub/backgrounds/heavy-snowfall.html\" sandbox=\"allow-downloads allow-forms allow-modals allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-SAME-ORIGIN allow-scripts\" allow=\"autoplay; fullscreen\" allowfullscreen=\"true\" loading=\"lazy\"></iframe>"
     },
     {
       "id": "blue-orbs",
       "title": "Shades of Blue Orbs",
       "description": "4K looping blue floating bokeh orbs motion background",
       "thumbnail": "https://static.videezy.com/system/resources/thumbnails/000/008/192/small/shades-of-blue-orbs-4k-motion-background.jpg",
-      "iframeSrc": "/backgrounds/blue-orbs.html",
+      "iframeSrc": "/atays-hub/backgrounds/blue-orbs.html",
       "sourceUrl": "https://static.videezy.com/system/resources/previews/000/008/192/original/4k0059.mp4",
-      "iframe": "<iframe title=\"Shades of Blue Orbs 4K Motion Background\" src=\"/backgrounds/blue-orbs.html\" allow=\"autoplay; fullscreen\" allowfullscreen=\"true\" loading=\"lazy\"></iframe>"
+      "iframe": "<iframe title=\"Shades of Blue Orbs 4K Motion Background\" src=\"/atays-hub/backgrounds/blue-orbs.html\" allow=\"autoplay; fullscreen\" allowfullscreen=\"true\" loading=\"lazy\"></iframe>"
     }
   ]
 }
