@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #080612;
+    color: #f5f3ff;
+    scroll-behavior: smooth;
+  }
+
+  html[data-accent="indigo"] {
+    --color-violet-100: oklch(93% 0.035 264);
+    --color-violet-200: oklch(87% 0.068 264);
+    --color-violet-300: oklch(78% 0.115 264);
+    --color-violet-400: oklch(67% 0.175 264);
+    --color-violet-500: oklch(58% 0.215 264);
+    --color-violet-600: oklch(50% 0.235 264);
+    --color-violet-700: oklch(43% 0.22 264);
+    --color-purple-500: oklch(56% 0.22 252);
+    --color-purple-600: oklch(48% 0.23 252);
+    --color-purple-700: oklch(41% 0.21 252);
+  }
+
+  html[data-accent="fuchsia"] {
+    --color-violet-100: oklch(95% 0.035 328);
+    --color-violet-200: oklch(89% 0.075 328);
+    --color-violet-300: oklch(80% 0.145 328);
+    --color-violet-400: oklch(70% 0.22 328);
+    --color-violet-500: oklch(60% 0.25 328);
+    --color-violet-600: oklch(50% 0.24 328);
+    --color-violet-700: oklch(42% 0.21 328);
+    --color-purple-500: oklch(62% 0.24 345);
+    --color-purple-600: oklch(51% 0.23 345);
+    --color-purple-700: oklch(43% 0.21 345);
+  }
+
+  html[data-accent="cyan"] {
+    --color-violet-100: oklch(95% 0.035 205);
+    --color-violet-200: oklch(89% 0.07 205);
+    --color-violet-300: oklch(82% 0.115 205);
+    --color-violet-400: oklch(73% 0.145 205);
+    --color-violet-500: oklch(60% 0.145 212);
+    --color-violet-600: oklch(48% 0.14 218);
+    --color-violet-700: oklch(40% 0.125 220);
+    --color-purple-500: oklch(58% 0.155 228);
+    --color-purple-600: oklch(47% 0.15 232);
+    --color-purple-700: oklch(39% 0.135 232);
+  }
+
+  body {
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(124, 58, 237, 0.22), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 90% 15%, rgba(192, 38, 211, 0.08), transparent 60%);
+    background-attachment: fixed;
+  }
+
+  html[data-accent="indigo"] body {
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(79, 70, 229, 0.28), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 90% 15%, rgba(56, 189, 248, 0.12), transparent 60%);
+  }
+
+  html[data-accent="fuchsia"] body {
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(192, 38, 211, 0.28), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 90% 15%, rgba(236, 72, 153, 0.12), transparent 60%);
+  }
+
+  html[data-accent="cyan"] body {
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(6, 182, 212, 0.24), transparent 65%),
+      radial-gradient(ellipse 55% 40% at 90% 15%, rgba(59, 130, 246, 0.14), transparent 60%);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: color-mix(in oklab, var(--color-violet-500) 35%, transparent);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-violet-400);
+    outline-offset: 2px;
+  }
+}
+
+.atayz-grid-backdrop {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--color-violet-400) 8%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-violet-400) 8%, transparent) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+html.reduce-motion *,
+html.reduce-motion *::before,
+html.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

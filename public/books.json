@@ -1,0 +1,137 @@
+{
+  "hub": "Atayz Hub",
+  "library": [
+    {
+      "id": "gn-books-portal",
+      "title": "gn-math Books & Manga",
+      "category": "Books",
+      "description": "Direct embed of gn-math.dev Books & Manga library with Bookracy search and PDF reader.",
+      "controls": "Browse Books or switch to Manga inside the frame",
+      "thumbnail": "",
+      "iframeSrc": "https://gn-math.dev/#books",
+      "iframe": "<iframe src=\"https://gn-math.dev/#books\" title=\"gn-math Books & Manga\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>",
+      "featured": true
+    },
+    {
+      "id": "mangaplus-catalog",
+      "title": "MANGA Plus Catalog",
+      "category": "Manga",
+      "description": "Official Shueisha MANGA Plus directory with free chapters of top ongoing and classic manga.",
+      "controls": "Scroll & click any manga title to read chapters",
+      "thumbnail": "",
+      "iframeSrc": "https://mangaplus.shueisha.co.jp/manga_list",
+      "iframe": "<iframe src=\"https://mangaplus.shueisha.co.jp/manga_list\" title=\"MANGA Plus Catalog\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>",
+      "featured": true
+    },
+    {
+      "id": "manga-one-piece",
+      "title": "One Piece",
+      "category": "Manga",
+      "description": "By Eiichiro Oda — Follow Monkey D. Luffy and the Straw Hat Pirates on MANGA Plus.",
+      "controls": "Click a chapter inside the reader · Arrow keys or scroll to read",
+      "thumbnail": "",
+      "iframeSrc": "https://mangaplus.shueisha.co.jp/titles/100020",
+      "iframe": "<iframe src=\"https://mangaplus.shueisha.co.jp/titles/100020\" title=\"One Piece\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "manga-chainsaw-man",
+      "title": "Chainsaw Man",
+      "category": "Manga",
+      "description": "By Tatsuki Fujimoto — Denji merges with his chainsaw devil Pochita on MANGA Plus.",
+      "controls": "Click a chapter inside the reader · Arrow keys or scroll to read",
+      "thumbnail": "",
+      "iframeSrc": "https://mangaplus.shueisha.co.jp/titles/100191",
+      "iframe": "<iframe src=\"https://mangaplus.shueisha.co.jp/titles/100191\" title=\"Chainsaw Man\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "manga-jujutsu-kaisen",
+      "title": "Jujutsu Kaisen",
+      "category": "Manga",
+      "description": "By Gege Akutami — Yuji Itadori enters the world of jujutsu sorcerers on MANGA Plus.",
+      "controls": "Click a chapter inside the reader · Arrow keys or scroll to read",
+      "thumbnail": "",
+      "iframeSrc": "https://mangaplus.shueisha.co.jp/titles/100034",
+      "iframe": "<iframe src=\"https://mangaplus.shueisha.co.jp/titles/100034\" title=\"Jujutsu Kaisen\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "manga-spy-x-family",
+      "title": "SPY x FAMILY",
+      "category": "Manga",
+      "description": "By Tatsuya Endo — A master spy builds a fake family full of secrets on MANGA Plus.",
+      "controls": "Click a chapter inside the reader · Arrow keys or scroll to read",
+      "thumbnail": "",
+      "iframeSrc": "https://mangaplus.shueisha.co.jp/titles/100079",
+      "iframe": "<iframe src=\"https://mangaplus.shueisha.co.jp/titles/100079\" title=\"SPY x FAMILY\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "manga-naruto",
+      "title": "Naruto",
+      "category": "Manga",
+      "description": "By Masashi Kishimoto — Naruto Uzumaki dreams of becoming Hokage on MANGA Plus.",
+      "controls": "Click a chapter inside the reader · Arrow keys or scroll to read",
+      "thumbnail": "",
+      "iframeSrc": "https://mangaplus.shueisha.co.jp/titles/100017",
+      "iframe": "<iframe src=\"https://mangaplus.shueisha.co.jp/titles/100017\" title=\"Naruto\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "book-pride-prejudice",
+      "title": "Pride and Prejudice",
+      "category": "Books",
+      "description": "By Jane Austen — Full illustrated HTML edition ready to read inside the hub.",
+      "controls": "Scroll or use Page Up / Page Down to read",
+      "thumbnail": "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg",
+      "iframeSrc": "https://www.gutenberg.org/cache/epub/1342/pg1342-images.html",
+      "iframe": "<iframe src=\"https://www.gutenberg.org/cache/epub/1342/pg1342-images.html\" title=\"Pride and Prejudice\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "book-alice-wonderland",
+      "title": "Alice's Adventures in Wonderland",
+      "category": "Books",
+      "description": "By Lewis Carroll — Full illustrated HTML edition ready to read inside the hub.",
+      "controls": "Scroll or use Page Up / Page Down to read",
+      "thumbnail": "https://www.gutenberg.org/cache/epub/11/pg11.cover.medium.jpg",
+      "iframeSrc": "https://www.gutenberg.org/cache/epub/11/pg11-images.html",
+      "iframe": "<iframe src=\"https://www.gutenberg.org/cache/epub/11/pg11-images.html\" title=\"Alice's Adventures in Wonderland\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "book-frankenstein",
+      "title": "Frankenstein",
+      "category": "Books",
+      "description": "By Mary Wollstonecraft Shelley — Full HTML edition ready to read inside the hub.",
+      "controls": "Scroll or use Page Up / Page Down to read",
+      "thumbnail": "https://www.gutenberg.org/cache/epub/84/pg84.cover.medium.jpg",
+      "iframeSrc": "https://www.gutenberg.org/cache/epub/84/pg84-images.html",
+      "iframe": "<iframe src=\"https://www.gutenberg.org/cache/epub/84/pg84-images.html\" title=\"Frankenstein\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "book-sherlock-holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "category": "Books",
+      "description": "By Arthur Conan Doyle — Twelve classic detective mysteries in full text.",
+      "controls": "Scroll or use Page Up / Page Down to read",
+      "thumbnail": "https://www.gutenberg.org/cache/epub/1661/pg1661.cover.medium.jpg",
+      "iframeSrc": "https://www.gutenberg.org/cache/epub/1661/pg1661-images.html",
+      "iframe": "<iframe src=\"https://www.gutenberg.org/cache/epub/1661/pg1661-images.html\" title=\"The Adventures of Sherlock Holmes\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "book-dracula",
+      "title": "Dracula",
+      "category": "Books",
+      "description": "By Bram Stoker — Classic gothic novel in full HTML edition.",
+      "controls": "Scroll or use Page Up / Page Down to read",
+      "thumbnail": "https://www.gutenberg.org/cache/epub/345/pg345.cover.medium.jpg",
+      "iframeSrc": "https://www.gutenberg.org/cache/epub/345/pg345-images.html",
+      "iframe": "<iframe src=\"https://www.gutenberg.org/cache/epub/345/pg345-images.html\" title=\"Dracula\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "book-great-gatsby",
+      "title": "The Great Gatsby",
+      "category": "Books",
+      "description": "By F. Scott Fitzgerald — Full HTML edition ready to read inside the hub.",
+      "controls": "Scroll or use Page Up / Page Down to read",
+      "thumbnail": "https://www.gutenberg.org/cache/epub/64317/pg64317.cover.medium.jpg",
+      "iframeSrc": "https://www.gutenberg.org/cache/epub/64317/pg64317-images.html",
+      "iframe": "<iframe src=\"https://www.gutenberg.org/cache/epub/64317/pg64317-images.html\" title=\"The Great Gatsby\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    }
+  ]
+}

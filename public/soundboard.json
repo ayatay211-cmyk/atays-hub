@@ -1,0 +1,178 @@
+{
+  "hub": "Atayz Hub",
+  "portals": [
+    {
+      "id": "gn-soundboard-portal",
+      "title": "gn-math Soundboard",
+      "category": "Tools",
+      "description": "Direct embed of gn-math.dev Soundboard inside Atayz Hub.",
+      "controls": "Click any sound button inside the frame",
+      "iframeSrc": "https://gn-math.dev/#soundboard",
+      "iframe": "<iframe src=\"https://gn-math.dev/#soundboard\" title=\"gn-math Soundboard\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "myinstants-portal",
+      "title": "MyInstants Full Directory",
+      "category": "Tools",
+      "description": "Browse thousands of community sound buttons on MyInstants.",
+      "controls": "Search and click buttons inside the frame",
+      "iframeSrc": "https://www.myinstants.com/en/index/us/",
+      "iframe": "<iframe src=\"https://www.myinstants.com/en/index/us/\" title=\"MyInstants Soundboard\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    }
+  ],
+  "sounds": [
+    {
+      "id": "vine-boom",
+      "title": "Vine Boom",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/vine-boom.mp3",
+      "hotkey": "1"
+    },
+    {
+      "id": "bruh",
+      "title": "Bruh",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/movie_1.mp3",
+      "hotkey": "2"
+    },
+    {
+      "id": "anime-wow",
+      "title": "Anime Wow",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/anime-wow-sound-effect.mp3",
+      "hotkey": "3"
+    },
+    {
+      "id": "rizz",
+      "title": "Rizz Sound",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/rizz-sound-effect.mp3",
+      "hotkey": "4"
+    },
+    {
+      "id": "among-us-role",
+      "title": "Among Us Role",
+      "category": "Gaming",
+      "mp3Url": "https://www.myinstants.com/media/sounds/among-us-role-reveal-sound.mp3",
+      "hotkey": "5"
+    },
+    {
+      "id": "metal-gear-alert",
+      "title": "Metal Gear Alert",
+      "category": "Gaming",
+      "mp3Url": "https://www.myinstants.com/media/sounds/metal-gear-alert-sound-effect_XKoHReZ.mp3",
+      "hotkey": "6"
+    },
+    {
+      "id": "spongebob-fail",
+      "title": "SpongeBob Fail",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/spongebob-fail.mp3",
+      "hotkey": "7"
+    },
+    {
+      "id": "wrong-buzzer",
+      "title": "Wrong Buzzer",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/wrong-answer-sound-effect.mp3",
+      "hotkey": "8"
+    },
+    {
+      "id": "ding",
+      "title": "Correct Ding",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/ding-sound-effect_2.mp3",
+      "hotkey": "9"
+    },
+    {
+      "id": "huh-cat",
+      "title": "HUH? Cat",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/huh-cat-meme.mp3"
+    },
+    {
+      "id": "undertaker-bell",
+      "title": "Undertaker Bell",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/undertakers-bell_2UwFCIe.mp3"
+    },
+    {
+      "id": "dun-dun-dun",
+      "title": "Dun Dun Dun",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/dun-dun-dun-sound-effect-brass_8nFBccR.mp3"
+    },
+    {
+      "id": "explosion",
+      "title": "Explosion",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/capcut-explosion-sound.mp3"
+    },
+    {
+      "id": "apple-pay",
+      "title": "Apple Pay Chime",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/applepay.mp3"
+    },
+    {
+      "id": "shocked",
+      "title": "Shocked",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/shocked-sound-effect.mp3"
+    },
+    {
+      "id": "faaah",
+      "title": "FAAAH",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/faaah.mp3"
+    },
+    {
+      "id": "gta-ringtone",
+      "title": "GTA Ringtone",
+      "category": "Gaming",
+      "mp3Url": "https://www.myinstants.com/media/sounds/gta-6-ringtone.mp3"
+    },
+    {
+      "id": "fears-notify",
+      "title": "Fears Notification",
+      "category": "Gaming",
+      "mp3Url": "https://www.myinstants.com/media/sounds/fears-to-fathom-notification-sound.mp3"
+    },
+    {
+      "id": "samsung-alarm",
+      "title": "Samsung Alarm",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/samsung-bass-boosted-alarm.mp3"
+    },
+    {
+      "id": "bone-crack",
+      "title": "Bone Crack",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/bone-crack.mp3"
+    },
+    {
+      "id": "horror-music",
+      "title": "Horror Suspense",
+      "category": "Effects",
+      "mp3Url": "https://www.myinstants.com/media/sounds/horrormememusic.mp3"
+    },
+    {
+      "id": "dexter-meme",
+      "title": "Dexter Theme",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/dexter-meme.mp3"
+    },
+    {
+      "id": "huss-phonk",
+      "title": "Huss Phonk",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/huss-huss-huss-phonk.mp3"
+    },
+    {
+      "id": "peppa-boosted",
+      "title": "Peppa Boosted",
+      "category": "Meme",
+      "mp3Url": "https://www.myinstants.com/media/sounds/peppa-pig-boosted.mp3"
+    }
+  ]
+}

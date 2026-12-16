@@ -1,0 +1,156 @@
+{
+  "hub": "Atayz Hub",
+  "movies": [
+    {
+      "id": "movy-uk-portal",
+      "title": "Movy",
+      "category": "Movies",
+      "description": "Movy.uk cinema portal (use Open in Tab if framed embedding is blocked)",
+      "controls": "Cinema Portal · Mouse",
+      "thumbnail": "https://archive.org/services/img/BigBuckBunny_124",
+      "iframeSrc": "https://www.movy.uk/",
+      "iframe": "<iframe src=\"https://www.movy.uk/\" title=\"Movy\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>",
+      "featured": true
+    },
+    {
+      "id": "movie-big-buck-bunny",
+      "title": "Big Buck Bunny",
+      "category": "Movies",
+      "description": "2008 · 3D Animated Comedy Short (Blender Foundation)",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/BigBuckBunny_124",
+      "iframeSrc": "https://archive.org/embed/BigBuckBunny_124",
+      "iframe": "<iframe src=\"https://archive.org/embed/BigBuckBunny_124\" title=\"Big Buck Bunny\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-sita-sings-the-blues",
+      "title": "Sita Sings the Blues",
+      "category": "Movies",
+      "description": "2008 · Animated Musical Feature by Nina Paley",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/Sita_Sings_the_Blues",
+      "iframeSrc": "https://archive.org/embed/Sita_Sings_the_Blues",
+      "iframe": "<iframe src=\"https://archive.org/embed/Sita_Sings_the_Blues\" title=\"Sita Sings the Blues\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-elephants-dream",
+      "title": "Elephants Dream",
+      "category": "Movies",
+      "description": "2006 · Surreal Sci-Fi 3D Animated Short",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/ElephantsDream",
+      "iframeSrc": "https://archive.org/embed/ElephantsDream",
+      "iframe": "<iframe src=\"https://archive.org/embed/ElephantsDream\" title=\"Elephants Dream\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-his-girl-friday",
+      "title": "His Girl Friday",
+      "category": "Movies",
+      "description": "1940 · Classic Screwball Comedy starring Cary Grant",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/his_girl_friday",
+      "iframeSrc": "https://archive.org/embed/his_girl_friday",
+      "iframe": "<iframe src=\"https://archive.org/embed/his_girl_friday\" title=\"His Girl Friday\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-house-on-haunted-hill",
+      "title": "House on Haunted Hill",
+      "category": "Movies",
+      "description": "1959 · Classic Horror Mystery starring Vincent Price",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/house_on_haunted_hill_ipod",
+      "iframeSrc": "https://archive.org/embed/house_on_haunted_hill_ipod",
+      "iframe": "<iframe src=\"https://archive.org/embed/house_on_haunted_hill_ipod\" title=\"House on Haunted Hill\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-jungle-book-1942",
+      "title": "The Jungle Book (1942)",
+      "category": "Movies",
+      "description": "1942 · Technicolor Adventure Classic starring Sabu",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/JungleBook",
+      "iframeSrc": "https://archive.org/embed/JungleBook",
+      "iframe": "<iframe src=\"https://archive.org/embed/JungleBook\" title=\"The Jungle Book (1942)\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-fast-and-furious-1954",
+      "title": "The Fast and the Furious (1954)",
+      "category": "Movies",
+      "description": "1954 · Classic Racing Thriller by Roger Corman",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/TheFastandtheFuriousJohnIreland1954goofyrip",
+      "iframeSrc": "https://archive.org/embed/TheFastandtheFuriousJohnIreland1954goofyrip",
+      "iframe": "<iframe src=\"https://archive.org/embed/TheFastandtheFuriousJohnIreland1954goofyrip\" title=\"The Fast and the Furious (1954)\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-carnival-of-souls",
+      "title": "Carnival of Souls",
+      "category": "Movies",
+      "description": "1962 · Atmospheric Cult Mystery Thriller",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/CarnivalofSouls",
+      "iframeSrc": "https://archive.org/embed/CarnivalofSouls",
+      "iframe": "<iframe src=\"https://archive.org/embed/CarnivalofSouls\" title=\"Carnival of Souls\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-charlie-chaplin-fest",
+      "title": "Charlie Chaplin Film Fest",
+      "category": "Movies",
+      "description": "Classic Silent Comedy Collection · Charlie Chaplin",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/charlie_chaplin_film_fest",
+      "iframeSrc": "https://archive.org/embed/charlie_chaplin_film_fest",
+      "iframe": "<iframe src=\"https://archive.org/embed/charlie_chaplin_film_fest\" title=\"Charlie Chaplin Film Fest\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-phantom-of-the-opera-1925",
+      "title": "The Phantom of the Opera (1925)",
+      "category": "Movies",
+      "description": "1925 · Silent Gothic Classic starring Lon Chaney",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/ThePhantomOfTheOpera1925",
+      "iframeSrc": "https://archive.org/embed/ThePhantomOfTheOpera1925",
+      "iframe": "<iframe src=\"https://archive.org/embed/ThePhantomOfTheOpera1925\" title=\"The Phantom of the Opera (1925)\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-nosferatu-1922",
+      "title": "Nosferatu (1922)",
+      "category": "Movies",
+      "description": "1922 · Classic German Expressionist Silent Film",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/nosferatu_1922",
+      "iframeSrc": "https://archive.org/embed/nosferatu_1922",
+      "iframe": "<iframe src=\"https://archive.org/embed/nosferatu_1922\" title=\"Nosferatu (1922)\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-voyage-prehistoric-women",
+      "title": "Voyage to the Planet of Prehistoric Women",
+      "category": "Movies",
+      "description": "1968 · Retro Space & Sci-Fi Adventure",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/VoyagetothePlanetofPrehistoricWomen",
+      "iframeSrc": "https://archive.org/embed/VoyagetothePlanetofPrehistoricWomen",
+      "iframe": "<iframe src=\"https://archive.org/embed/VoyagetothePlanetofPrehistoricWomen\" title=\"Voyage to the Planet of Prehistoric Women\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-utopia-laurel-hardy",
+      "title": "Utopia (Atoll K)",
+      "category": "Movies",
+      "description": "1951 · Classic Comedy starring Laurel and Hardy",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/utopia",
+      "iframeSrc": "https://archive.org/embed/utopia",
+      "iframe": "<iframe src=\"https://archive.org/embed/utopia\" title=\"Utopia (Atoll K)\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    },
+    {
+      "id": "movie-his-new-job-1915",
+      "title": "His New Job (1915)",
+      "category": "Movies",
+      "description": "1915 · Classic Silent Short starring Charlie Chaplin",
+      "controls": "Player Controls · Fullscreen",
+      "thumbnail": "https://archive.org/services/img/HisNewJobCharlesChaplin-1915",
+      "iframeSrc": "https://archive.org/embed/HisNewJobCharlesChaplin-1915",
+      "iframe": "<iframe src=\"https://archive.org/embed/HisNewJobCharlesChaplin-1915\" title=\"His New Job (1915)\" width=\"100%\" height=\"100%\" style=\"border:0;\" allowfullscreen></iframe>"
+    }
+  ]
+}

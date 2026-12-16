@@ -1,0 +1,6 @@
+{
+  "name": "Atayz Hub",
+  "description": "A purple-themed unblocked games portal storing each game as an iframe inside a JSON catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
